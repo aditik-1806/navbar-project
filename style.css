@@ -1,0 +1,71 @@
+body{
+     background-color:yellow;
+     background: linear-gradient(to right,rgb(182, 206, 206), rgb(27, 142, 219));
+     backdrop-filter: blur(10px);
+}
+.navbar{
+      background: black;
+      width: 80;
+      margin:50px auto;
+      padding:15px;
+      display:flex;
+      justify-content: space-between;
+      align-items:center;
+      border-radius: 10px;
+}
+.menu{
+    display: flex;
+    list-style: none;
+    gap:30px;
+    font-size: 20px;
+
+}
+.menu a{
+    padding:8px 12px;
+    display: block;
+    transition: 0.3px;
+    color:beige;
+    text-decoration: none;
+}
+a{
+    color: white
+    text-decoration: none;
+}
+.dropdown > a {
+    background:none;
+    padding:10px;
+}
+.dropdown::hover > a {
+    background:white;
+    color:biege;
+}
+.submenu{
+    display: none;
+    position:absolute;
+    background: lightgray ;
+    padding:10px;
+    list-style:circle;
+    list-style-type: disc;
+
+}
+.dropdown:hover .submenu{
+    display:block;
+     background: linear-gradient(to right,rgb(182, 206, 206), rgb(27, 142, 219));
+}
+.submenu::before {
+    content: "" ;
+    position: absolute;
+    top: -10;
+    left:20px;
+
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid lightgray;
+}
+.logo{
+    color:white;
+    text-shadow: 0 0 10px white;
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
